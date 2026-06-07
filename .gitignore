@@ -1,0 +1,77 @@
+######################################################################
+# Build Tools
+
+.gradle
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+.flattened-pom.xml
+
+######################################################################
+# IDE
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+nbproject/private/
+build/*
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+######################################################################
+# Others
+*.log
+*.xml.versionsBackup
+*.swp
+
+!*/build/*.java
+!*/build/*.html
+!*/build/*.xml
+
+### JRebel ###
+rebel.xml
+/jeeflock-loader/jeeflock-loader-encrypt/libs/
+/jeeflock-loader/jeeflock-loader-launcher/bin/launcher.exe
+/jeeflock-loader/jeeflock-loader-launcher/bin/launcher
+/jeeflock-modular/jeeflock-module-demo/jeeflock-module-demo-admin/src/main/resources/admin/
+/jeeflock-modular/jeeflock-module-lowcode/jeeflock-module-lowcode-admin/src/main/resources/admin/
+dist-prod/
+dist-prod.zip
+
+!**/src/main/**/target/
+!**/src/test/**/target/
+**/resources/web/assets/
+
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+/dist*
+*-lock.*
+pnpm-debug
+stats.html
+.vtj/histories
+/jeeflock-module-recycle-pc/web/web.zip
+/desktop/dcloud-collector-qt/.cache/
+/desktop/zsxq-collector-qt/cmake-build-debug/
+/temp/
+/sql/2026-04-29-demand.sql
