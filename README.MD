@@ -301,3 +301,7 @@ pnpm exec eslint src/views/drama src/api/drama
 - 订阅 UI 闭环：补 App/H5 端订阅购买、续订、取消、退款、争议状态展示。
 - 运营配置闭环：继续完善访问策略、支付渠道、爬虫规则、投放平台、统计看板等后台配置体验。
 - 旧业务清理：持续清理 `card/recycle/mall` 残留，确保新短剧业务只依赖结构化 `drama_*` 数据。
+
+## 联系我们
+
+![qrcode_jeeflock.jpg](imgs/qrcode_jeeflock.jpg)
